@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A ritmo de piel - Creando sueños</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Segoe UI',sans-serif;background:linear-gradient(135deg,#5b2c6f,#ffffff);} 
+header{background:#5b2c6f;color:white;text-align:center;padding:60px 20px;}
+header img{max-width:320px;margin-bottom:10px;}
+h1,h2{margin:0;font-size:38px;font-weight:600;}
+nav{background:white;text-align:center;padding:18px;box-shadow:0 3px 10px rgba(0,0,0,0.1);} 
+nav a{margin:0 20px;text-decoration:none;color:#5b2c6f;font-weight:bold;}
+section{max-width:1100px;margin:50px auto;background:white;padding:45px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,0.12);} 
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;}
+.card{background:#f4ecf7;padding:30px;border-radius:12px;text-align:center;transition:.3s;}
+.card:hover{transform:translateY(-6px);} 
+.card h3{color:#5b2c6f;}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;}
+.gallery img{width:100%;border-radius:12px;height:220px;object-fit:cover;}
+.social{display:flex;gap:25px;justify-content:center;font-size:30px;margin-top:20px;}
+.social a{color:#5b2c6f;}
+footer{background:#5b2c6f;color:white;text-align:center;padding:25px;margin-top:40px;}
+.whatsapp{
+position:fixed;bottom:25px;right:25px;background:#25D366;color:white;
+font-size:28px;padding:16px;border-radius:50%;text-decoration:none;
+box-shadow:0 6px 15px rgba(0,0,0,.3);
+}
+.map{width:100%;height:300px;border:0;border-radius:12px;}
+</style>
+</head>
+<body>
+
+<header>
+<img src="logo.png" alt="Logo">
+<h1>A ritmo de piel</h1>
+<h2>Creando sueños</h2>
+</header>
+
+<nav>
+<a href="#nosotros">Nosotros</a>
+<a href="#servicios">Servicios</a>
+<a href="#galeria">Galería</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<section id="nosotros">
+<h2>Quiénes somos</h2>
+<p>Somos una empresa dedicada a promover el bienestar físico, emocional y artístico mediante el baile. Nuestro objetivo es mejorar la calidad de vida, fortalecer el cuerpo y fomentar la expresión artística.</p>
+</section>
+
+<section id="servicios">
+<h2>Servicios</h2>
+<div class="services">
+<div class="card"><h3>Bailoterapia</h3><p>Actividad física divertida para mejorar salud y bienestar.</p></div>
+<div class="card"><h3>Fortalecimiento físico</h3><p>Rutinas guiadas para mejorar resistencia y condición física.</p></div>
+<div class="card"><h3>Baile artístico</h3><p>Formación en diferentes estilos de danza.</p></div>
+<div class="card"><h3>Coreografías especiales</h3><p>Montajes personalizados para eventos.</p></div>
+</div>
+</section>
+
+<section id="galeria">
+<h2>Galería</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1508704019882-f9cf40e475b4">
+<img src="https://images.unsplash.com/photo-1518611012118-696072aa579a">
+<img src="https://images.unsplash.com/photo-1524594157361-7d06a6ff56f1">
+<img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e">
+</div>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+<p><b>Email:</b> aritmodepiel@gmail.com</p>
+<p><b>WhatsApp:</b> +57 310 408 4375</p>
+
+<h3>Ubicación</h3>
+<iframe class="map" src="https://maps.google.com/maps?q=calle+16+N+13-29+Timbio+Cauca+Colombia&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+
+<h3>Redes sociales</h3>
+<div class="social">
+<a href="#"><i class="fab fa-facebook"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-tiktok"></i></a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 A ritmo de piel - Creando sueños</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/573104084375"><i class="fab fa-whatsapp"></i></a>
+
+</body>
+</html>
